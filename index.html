@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central Motors | Mototáxi e Entregas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <style>
+        .bg-custom { background-color: #1a1a1a; }
+        .text-primary { color: #facc15; } /* Amarelo tipo sinalização */
+        .btn-primary { background-color: #facc15; color: #000; transition: 0.3s; }
+        .btn-primary:hover { background-color: #eab308; transform: scale(1.05); }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- Navegação -->
+    <nav class="bg-custom p-4 text-white sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold italic tracking-tighter">CENTRAL <span class="text-primary">MOTORS</span></h1>
+            <div class="hidden md:flex space-x-6">
+                <a href="#servicos" class="hover:text-primary">Serviços</a>
+                <a href="#baixar" class="hover:text-primary">Aplicativo</a>
+                <a href="#contato" class="hover:text-primary">Contato</a>
+            </div>
+            <a href="COLE_AQUI_LINK_WEBAPP_MACHINE" class="btn-primary px-5 py-2 rounded-full font-bold text-sm">PEDIR AGORA</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-custom text-white py-16 px-4 text-center border-b-4 border-primary">
+        <h2 class="text-4xl md:text-6xl font-black mb-4">MOTO TÁXI E ENTREGAS RÁPIDAS</h2>
+        <p class="text-lg md:text-xl mb-8 text-gray-400">A agilidade que você precisa, com a confiança que você merece.</p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="COLE_AQUI_LINK_WEBAPP_MACHINE" class="btn-primary px-8 py-4 rounded-lg font-black text-xl flex items-center justify-center">
+                <i class="fas fa-motorcycle mr-2"></i> SOLICITAR VIAGEM
+            </a>
+            <a href="https://wa.me" class="bg-green-600 hover:bg-green-700 px-8 py-4 rounded-lg font-black text-xl flex items-center justify-center">
+                <i class="fab fa-whatsapp mr-2"></i> WHATSAPP
+            </a>
+        </div>
+    </header>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-16 container mx-auto px-4">
+        <h3 class="text-3xl font-bold text-center mb-12">Nossos Serviços</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-md text-center border-t-4 border-primary">
+                <i class="fas fa-user-friends text-4xl text-primary mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Moto Táxi</h4>
+                <p class="text-gray-600">Transporte de passageiros com segurança, rapidez e pilotos treinados.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md text-center border-t-4 border-primary">
+                <i class="fas fa-box-open text-4xl text-primary mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Entregas</h4>
+                <p class="text-gray-600">Documentos, encomendas e delivery com rastreamento em tempo real.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-md text-center border-t-4 border-primary">
+                <i class="fas fa-building text-4xl text-primary mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Empresas</h4>
+                <p class="text-gray-600">Soluções corporativas com faturamento mensal e painel de controle.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chamada para App -->
+    <section id="baixar" class="bg-gray-200 py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-6">Peça pelo nosso Aplicativo</h3>
+            <p class="mb-8 text-gray-700">Acompanhe seu motorista no mapa e pague direto pelo app.</p>
+            <div class="flex justify-center gap-6">
+                <a href="LINK_PLAY_STORE"><img src="https://upload.wikimedia.org" alt="Google Play" class="h-12"></a>
+                <a href="LINK_APP_STORE"><img src="https://upload.wikimedia.org" alt="App Store" class="h-12"></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="bg-custom text-white py-10 px-4">
+        <div class="container mx-auto text-center">
+            <p class="font-bold text-xl mb-4">Central Motors</p>
+            <p class="text-gray-400 mb-6 italic">Sua encomenda e seu destino em boas mãos.</p>
+            <div class="text-sm text-gray-500">
+                &copy; 2024 Central Motors - Todos os direitos reservados. <br>
+                Powered by Machine.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Whatsapp Flutuante -->
+    <a href="https://wa.me" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
